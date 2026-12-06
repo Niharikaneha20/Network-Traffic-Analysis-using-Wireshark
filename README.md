@@ -116,7 +116,28 @@ or a cybersecurity attack.
 | tcp.analysis.lost_segment | Missing segment indicators |
 | tcp.flags.reset == 1 | TCP connection resets |
 | tcp.analysis.flags | TCP analysis events |
+## Network Traffic Visualizations
 
+### Protocol Hierarchy Analysis
+
+The protocol hierarchy illustrates the distribution of
+network protocols across 750,622 captured packets.
+
+![Protocol Hierarchy Analysis](screenshots/19_Protocol_Hierarchy.png)
+
+### Network Traffic I/O Graph
+
+The I/O graph visualizes packet transmission rates,
+traffic spikes, and TCP analysis events throughout
+the approximately 98.7-minute capture period.
+
+![Network Traffic IO Graph](screenshots/22_Network_Traffic_IO_Graph.png)
+
+The visualization highlights variations in network
+activity and helps identify periods that may require
+further investigation.
+
+---
 ## Key Findings
 
 - TCP was the dominant transport protocol.
