@@ -1,0 +1,34 @@
+# Raw network packet captures
+captures/
+*.pcap
+*.pcapng
+*.cap
+
+# Sensitive endpoint information
+datasets/ipv4_endpoints.csv
+
+# Unreviewed screenshots
+screenshots/
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Sensitive configuration files
+.env
+.env.*
